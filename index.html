@@ -107,7 +107,7 @@ p{max-width:var(--measure)}
 .clip video{display:block;width:100%;aspect-ratio:9/16;height:auto;border-radius:12px;background:#000;object-fit:cover}
 .clip h3{font-family:var(--display);font-weight:400;font-size:clamp(36px,5vw,56px);line-height:1;margin:6px 0 12px}
 .clip p{color:var(--muted);margin:0 0 20px}
-@media (max-width:720px){.clip{grid-template-columns:1fr;padding:24px}.clip video{max-width:360px;margin:0 auto}}
+@media (max-width:720px){.clip{grid-template-columns:1fr;padding:24px}.clip video,.clip > img{max-width:360px;margin:0 auto}}
 .clip.soon{grid-template-columns:1fr}
 .origin h3{font-family:var(--display);font-weight:400;font-size:clamp(40px,6vw,64px);line-height:1;margin:6px 0 12px}
 .origin p{margin:0;color:var(--muted)}
@@ -322,7 +322,8 @@ ym(114453496, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
         </div>
       </div>
 
-      <div class="clip soon">
+      <div class="clip">
+        <img src="media/narisuy-mechty-photo.jpg" alt="Екатерина Астра" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;height:auto;object-fit:cover;border-radius:12px;background:#000">
         <div>
           <div class="eyebrow">Песня</div>
           <h3>Нарисуй мечты</h3>
