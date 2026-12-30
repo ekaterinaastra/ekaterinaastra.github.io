@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ekaterinaastra.ru/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ekaterinaastra.ru/roditelyam.html</loc>
@@ -19,5 +19,9 @@
   <url>
     <loc>https://ekaterinaastra.ru/pape/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ekaterinaastra.ru/pokrovitelnitsa-mat/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
